@@ -44,8 +44,6 @@
 
 (define-key company-mode-map (kbd "TAB") #'company-indent-or-complete-common)
 
-(js2r-add-keybindings-with-prefix "C-c C-r")
-
 ;; TODO: there are better pre-existing tools that do this, with
 ;; convenient cleanup commands.
 (defun wh/insert-console-log ()
